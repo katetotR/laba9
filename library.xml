@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+    <book id="1" total="3" available="3">
+        <title>Java Programming</title>
+        <author>James Gosling</author>
+        <year>2020</year>
+        <price>49.99</price>
+        <category>programming</category>
+    </book>
+    <book id="2" total="4" available="4">
+        <title>Design Patterns</title>
+        <author>Erich Gamma</author>
+        <year>1994</year>
+        <price>39.99</price>
+        <category>computer-science</category>
+    </book>
+    <book id="3" total="5" available="5">
+        <title>Капитанская дочка</title>
+        <author>Александр Пушкин</author>
+        <year>1836</year>
+        <price>15.50</price>
+        <category>Роман</category>
+    </book>
+    <book id="4" total="6" available="6">
+        <title>Евгений Онегин</title>
+        <author>Александр Пушкин</author>
+        <year>1833</year>
+        <price>17.00</price>
+        <category>Роман</category>
+    </book>
+    <book id="5" total="3" available="0">
+        <title>Пиковая дама</title>
+        <author>Александр Пушкин</author>
+        <year>1834</year>
+        <price>12.50</price>
+        <category>Повесть</category>
+    </book>
+    <book id="6" total="4" available="4">
+        <title>Война и мир</title>
+        <author>Лев Толстой</author>
+        <year>1869</year>
+        <price>45.00</price>
+        <category>Роман</category>
+    </book>
+    <book id="7" total="5" available="5">
+        <title>Анна Каренина</title>
+        <author>Лев Толстой</author>
+        <year>1877</year>
+        <price>24.50</price>
+        <category>Роман</category>
+    </book>
+    <book id="8" total="6" available="6">
+        <title>Детство</title>
+        <author>Лев Толстой</author>
+        <year>1852</year>
+        <price>11.00</price>
+        <category>Повесть</category>
+    </book>
+    <book id="9" total="3" available="3">
+        <title>Ревизор</title>
+        <author>Николай Гоголь</author>
+        <year>1836</year>
+        <price>14.00</price>
+        <category>Комедия</category>
+    </book>
+    <book id="10" total="4" available="4">
+        <title>Шинель</title>
+        <author>Николай Гоголь</author>
+        <year>1842</year>
+        <price>10.50</price>
+        <category>Повесть</category>
+    </book>
+    <book id="11" total="5" available="5">
+        <title>Мёртвые души</title>
+        <author>Николай Гоголь</author>
+        <year>1842</year>
+        <price>20.00</price>
+        <category>Поэма</category>
+    </book>
+    <book id="12" total="6" available="6">
+        <title>Идиот</title>
+        <author>Фёдор Достоевский</author>
+        <year>1869</year>
+        <price>22.00</price>
+        <category>Роман</category>
+    </book>
+    <book id="13" total="3" available="3">
+        <title>Преступление и наказание</title>
+        <author>Фёдор Достоевский</author>
+        <year>1866</year>
+        <price>25.00</price>
+        <category>Роман</category>
+    </book>
+    <book id="14" total="4" available="4">
+        <title>Вишнёвый сад</title>
+        <author>Антон Чехов</author>
+        <year>1904</year>
+        <price>13.50</price>
+        <category>Комедия</category>
+    </book>
+    <book id="15" total="5" available="5">
+        <title>Чайка</title>
+        <author>Антон Чехов</author>
+        <year>1896</year>
+        <price>12.00</price>
+        <category>Комедия</category>
+    </book>
+</library>
